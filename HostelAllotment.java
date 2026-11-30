@@ -16,7 +16,7 @@ public class HostelAllotment {
         Scanner sc = new Scanner(System.in);
 
         
-        int n = 21;
+        int n = 3;
 
         Student[] s = new Student[n];
 
